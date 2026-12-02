@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # รันครั้งเดียวหลัง fork: ใส่ URL ของ repo, Student ID และโดเมน แล้ว commit + push
-# ใช้: ./personalize.sh user07 irobiz.net
+# ใช้: bash personalize.sh user07 irobiz.net
 # ใน Codespace: รัน unset GITHUB_TOKEN; gh auth login -w -s repo,workflow; gh auth setup-git ก่อน (token ของ Codespace push ไป fork นี้ไม่ได้)
 set -euo pipefail
 SID=${1:?usage: $0 <student-id> <lab-domain>}

@@ -14,7 +14,7 @@ overlays/prod             ดู diff เท่านั้น: kubectl kustomiz
 
 ## เริ่มต้น
 1. Fork repo นี้ (public) ไปที่บัญชี/Org ของคุณ แล้ว clone ใน Codespace
-2. แทน `__GITOPS_REPO_URL__`, `__STUDENT_ID__`, `__LAB_DOMAIN__` ใน `apps/ overlays/ bootstrap/` ด้วย `sed` แล้ว commit + push (คู่มือ Day 2 ขั้น 0.4; หรือใช้ `./personalize.sh user07`)
+2. แทน `__GITOPS_REPO_URL__`, `__STUDENT_ID__`, `__LAB_DOMAIN__` ใน `apps/ overlays/ bootstrap/` ด้วย `sed` แล้ว commit + push (คู่มือ Day 2 ขั้น 0.4; หรือใช้ `bash personalize.sh user07 irobiz.net`)
 3. หลังสร้าง k3s: `kubectl apply -f bootstrap/root-app.yaml` (คู่มือ Day 2 ขั้น C.2)
 
 ## Release v1.1 และ Rollback
